@@ -12,8 +12,8 @@ export class TasksService {
 
   getTasks(): { id: number; title: string }[] {
     return [
-      { id: 1, title: 'Learn Node.js' },
-      { id: 2, title: 'Build AI Project' },
+      { id: 1, title: 'L' },
+      { id: 2, title: 'I' },
     ];
   }
 }
